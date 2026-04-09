@@ -1,0 +1,7 @@
+sim/
+*.vvp
+*.vcd
+*.log
+*.jou
+*.str
+*.rpt
